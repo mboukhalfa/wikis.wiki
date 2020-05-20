@@ -1,3 +1,5 @@
-install ansible:
-yum install epel-release
-yum install ansible
+# install ansible:
+
+`yum install epel-release`
+
+`yum install ansible`
